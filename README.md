@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+<!-- ACTIVITY:START -->
+_Updated automatically. Nothing outside these markers is touched._
+
+| Field | Value |
+| --- | --- |
+| Last checked | 2026-12-26T08:00:42+02:00 |
+| Primary language | TypeScript (plus CSS, JavaScript) |
+| Open issues | 0 |
+| Last human commit | 2025-11-19 |
+
+Recent checks:
+
+- 2026-12-26T08:00:42+02:00
+<!-- ACTIVITY:END -->
